@@ -23,14 +23,14 @@ public class Solution {
 		Deque<Character> stack = new ArrayDeque<>();
 	
 		for (int i = 0; i < num.length(); i++) {
-	
+
 			char digit = num.charAt(i);
-	
+
 			while (!stack.isEmpty() && k > 0 && stack.peek() > digit) {
 				stack.pop();
 				k--;
 			}   
-	
+
 			stack.push(digit);
 		}
 	
@@ -40,15 +40,15 @@ public class Solution {
 		}
 	
 		while (stack.size() > 1 && stack.getLast() == '0') {
-				stack.removeLast();
-			}        
-	
-			StringBuilder sb = new StringBuilder();
-	
-			while (!stack.isEmpty()) {
-				sb.append(stack.pollLast());
-			}
-	
+			stack.removeLast();
+		}        
+
+		StringBuilder sb = new StringBuilder();
+
+		while (!stack.isEmpty()) {
+			sb.append(stack.pollLast());
+		}
+
 		return sb.toString();
 	}
 }
