@@ -8,11 +8,13 @@
 # one is also bad, the final version uses binary search: a bad mid is kept as a candidate (right = mid)
 # and a good mid is discarded (left = mid + 1), until a single candidate remains.
 
+# The isBadVersion API is already defined for you.
+# def isBadVersion(version: int) -> bool:
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
         
-        left, right = 0, n
+        left, right = 1, n
 
         while left < right:
             
@@ -23,10 +25,8 @@ class Solution:
             else:
                 left = mid + 1
         
-        return 
+        return left
 
-# Aux method to avoid the error warning
-def isBadVersion(n: int) -> bool:
-    return True
+
 
     
