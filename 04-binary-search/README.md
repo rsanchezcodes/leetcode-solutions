@@ -19,4 +19,4 @@ Halving the search space on every iteration, not just over literal sorted arrays
 
 | # LeetCode | Name | Language | Time complexity | Space complexity | Notes |
 |---|---|---|---|---|---|
-| | | | | | |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Python | O(log n) | O(1) | Binary search for the first bad version; a bad mid stays in range (right = mid) because it may be the answer |
